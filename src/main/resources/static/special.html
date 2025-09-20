@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Today's Special</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f7f7f7; }
+        .container {
+            width: 400px;
+            margin: 80px auto;
+            padding: 20px;
+            background: white;
+            border-left: 6px solid #ff9800;
+            border-radius: 8px;
+            box-shadow: 0 0 6px rgba(0,0,0,0.2);
+        }
+        h2 { text-align: center; color: #ff9800; }
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #ff9800;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        button:hover { background: #e68900; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Today's Special</h2>
+        <form action="http://localhost:8080/specials/add" method="post">
+            <label>Special Dish</label>
+            <input type="text" name="dishName" placeholder="Enter Dish of the Day" required>
+            <button type="submit">Save Special</button>
+        </form>
+    </div>
+</body>
+</html>

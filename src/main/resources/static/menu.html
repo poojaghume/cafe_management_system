@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu Management</title>
+    <style>
+        body { font-family: Arial; background: #f7f7f7; }
+        .container { width: 500px; margin: 50px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 0 6px rgba(0,0,0,0.2); }
+        h2 { text-align: center; }
+        input, select { width: 100%; padding: 10px; margin: 8px 0; border: 1px solid #ccc; border-radius: 6px; }
+        button { width: 100%; padding: 10px; background: #4CAF50; border: none; color: white; font-size: 16px; border-radius: 6px; cursor: pointer; }
+        button:hover { background: #45a049; }
+        label.checkbox { display: block; margin: 10px 0; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Menu Management</h2>
+    <form action="/menu/add" method="post">
+        <label>Item Name</label>
+        <input type="text" name="itemName" placeholder="Enter Item Name" required>
+
+        <label>Category</label>
+        <select name="category" required>
+            <option value="">Select Category</option>
+            <option>Beverages</option>
+            <option>Snacks</option>
+            <option>Desserts</option>
+        </select>
+
+        <label>Price</label>
+        <input type="number" name="price" placeholder="Enter Price" required step="0.01">
+
+        <label class="checkbox">
+            <input type="checkbox" name="dailySpecial"> Daily Special
+        </label>
+
+        <button type="submit">Add Item</button>
+    </form>
+</div>
+</body>
+</html>
